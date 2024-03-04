@@ -12,5 +12,7 @@
 *  Creating a Survey
 *  Editing and deleting Surveys
 *  Answering Surveys
-4. Advanced Features
+4. Added Features 
+* Font Awesome 
+* Answering different type of questions
 5. What I learned
