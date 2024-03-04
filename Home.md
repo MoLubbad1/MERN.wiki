@@ -14,5 +14,6 @@
 *  Answering Surveys
 4. Added Features 
 * Font Awesome 
-* Answering different type of questions
+* Answering different type of questions 
+* Prepopulating the different fields in editing and answering
 5. What I learned
