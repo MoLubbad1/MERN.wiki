@@ -13,7 +13,4 @@
 *  Editing and deleting Surveys
 *  Answering Surveys
 4. Advanced Features
-5. Customizing Survey Design
-
-***
-
+5. What I learned
