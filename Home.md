@@ -16,6 +16,6 @@
 * Font Awesome 
 * Answering different type of questions 
 * Prepopulating the different fields in editing and answering
-5. What I learned 
+5. Project Summary 
 * What I learned 
 * Future uses
