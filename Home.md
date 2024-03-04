@@ -5,7 +5,9 @@
 ## Table of Contents 
 
 1. Introduction
-2. Getting Started
+2. Getting Started 
+* How to launch from command prompt 
+* How to get to the website
 3. Usage
 *  Creating a Survey
 *  Editing and deleting Surveys
